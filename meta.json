@@ -1,0 +1,5 @@
+{
+  "consoleVersion": "1.0.0-alpha.1",
+  "name": "first-cartridge",
+  "description": "B0（キーボードではZ）とB1（キーボードではX）を押すと、色の付いた文字が踊ります🎵"
+}
